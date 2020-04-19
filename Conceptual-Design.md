@@ -47,18 +47,3 @@ Resource
 * time_reserved
 * time released
 * expire_time
-
-{| class="wikitable"
-|-
-! Field
-! Type
-! Comment
-|-
-| id
-| int
-| something
-|-
-| name
-| char
-| something
-|}
