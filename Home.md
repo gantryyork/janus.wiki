@@ -1,9 +1,9 @@
 Welcome to the janus wiki!
 
-System Concept
-Technologies used
-System Requirements
-Initial Setup of Dev Environment
-Install Janus
+1. System Concept 
+1. Technologies used
+1. System Requirements
+1. Initial Setup of Dev Environment
+1. Install Janus
 
 
