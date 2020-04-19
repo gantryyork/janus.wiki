@@ -56,9 +56,9 @@ Resource
 |-
 | id
 | int
-| 
+| something
 |-
 | name
 | char
-| 
+| something
 |}
