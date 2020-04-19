@@ -22,6 +22,7 @@ Create a Python virtual environment
 Go into the virtual environment
 
 `cd JanusEnv`
+
 `source bin/activate`
 
 Install Django
