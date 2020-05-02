@@ -17,7 +17,7 @@ Install Python's virtual environments
 
 Create a Python virtual environment
 
-`virtualenv janus`
+`virtualenv JanusEnv`
 
 Go into the virtual environment
 
